@@ -1,0 +1,73 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 30vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color:beige;
+  min-height: 15vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 200%;
+  font-style: italic;
+  font-weight: bolder;
+
+  color: white;
+}
+
+
+.App-link {
+  color: beige;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+.ca-rd{
+  background-color: maroon;
+
+}
+.browse-text{
+  color: maroon;
+}
+
+.page-color{
+  background-color: beige;
+}
+.butt-on{
+  background-color: maroon;
+}
+.elara-luxe{
+  font-style: italic;
+  color:maroon;
+}
+.x-y{
+  color: gold;
+}
+.carousel-img{
+  height: 500px;
+  object-fit: cover;
+  border-radius: 10px;
+  width: 100%;
+
+}
+
+
+
